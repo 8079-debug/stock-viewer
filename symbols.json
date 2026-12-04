@@ -40,5 +40,26 @@
     "kind": "stock",
     "em": null,
     "sina": "00700"
+  },
+  "02800": {
+    "name": "盈富基金（恒生指数）",
+    "market": "港股",
+    "kind": "etf",
+    "em": null,
+    "sina": "02800"
+  },
+  "02828": {
+    "name": "恒生中国企业（国企指数）",
+    "market": "港股",
+    "kind": "etf",
+    "em": null,
+    "sina": "02828"
+  },
+  "03033": {
+    "name": "南方恒生科技（恒生科技）",
+    "market": "港股",
+    "kind": "etf",
+    "em": null,
+    "sina": "03033"
   }
 }
