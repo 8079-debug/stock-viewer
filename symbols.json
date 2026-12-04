@@ -1,0 +1,44 @@
+{
+  "510300": {
+    "name": "沪深300ETF",
+    "market": "A股",
+    "kind": "etf",
+    "em": "1.510300",
+    "sina": "sh510300"
+  },
+  "510500": {
+    "name": "中证500ETF",
+    "market": "A股",
+    "kind": "etf",
+    "em": "1.510500",
+    "sina": "sh510500"
+  },
+  "159915": {
+    "name": "创业板ETF",
+    "market": "A股",
+    "kind": "etf",
+    "em": "0.159915",
+    "sina": "sz159915"
+  },
+  "SPY": {
+    "name": "标普500ETF",
+    "market": "美股",
+    "kind": "etf",
+    "em": "107.SPY",
+    "sina": "SPY"
+  },
+  "QQQ": {
+    "name": "纳指100ETF",
+    "market": "美股",
+    "kind": "etf",
+    "em": "105.QQQ",
+    "sina": "QQQ"
+  },
+  "00700": {
+    "name": "腾讯控股",
+    "market": "港股",
+    "kind": "stock",
+    "em": null,
+    "sina": "00700"
+  }
+}
